@@ -32,3 +32,30 @@ suite.add('RegExp#test', function() {
 // run async
 .run({ 'async': true });
 ```
+***
+RESTful services:
+* addressability
+* statelessness
+
+A resource is a source of representations, and a representation is just some data about
+the current state of a resource.
+
+Http HEAD method is used to retrieve resource metadata representation without downloading entity body.
+Http OPTIONS methodis used to check which HTTP methods this reource supports. As a response client receive header "Allow: GET, POST, ..."
+
+The difference between PUT and POST
+is this: the client uses PUT when it’s in charge of deciding which URI the new resource
+should have. The client uses POST when the server is in charge of deciding which URI
+the new resource should have.
+
+The response of POST request usually has an HTTP status code of 201
+(“Created”). Its Location header contains the URI of the newly created subordinate
+resource.
+
+When correctly used, GET and HEAD requests are safe. GET, HEAD, PUT
+and DELETE requests are idempotent.A GET or HEAD request is a request to read some data, not a request to change any
+server state. The client can make a GET or HEAD request 10 times and it’s the same
+as making it once, or never making it at all.
+
+Resource is idempotent if making one request is the same as making a series of identical requests. The second and subsequent requests leave the
+resource state in exactly the same state as the first request did. POST is neither safe nor idempotent.
