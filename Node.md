@@ -1,0 +1,1 @@
+[Testing nodejs REST app](https://developer.ibm.com/node/2016/06/28/future-directions-for-diagnostics-in-node-js-production-environments/?utm_source=nodeweekly&utm_medium=email)
